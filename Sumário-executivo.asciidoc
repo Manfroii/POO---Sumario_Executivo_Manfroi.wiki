@@ -1,0 +1,78 @@
+----
+Sumário Executivo: Sistema de Venda e Entregas de Alimentos dentro da UTFPR
+----
+* Introdução
+A busca por produtos baratos está cada vez mais intensa entre os universitários. Juntamente com a necessidade de se manter, cada universitário precisa de uma atividade para se desenvolver e talvez ser remunerado.
+A venda e organização de refeições em aplicativo em não se baseia apenas de comprar no aplicativo. Envolve a previsão de demanda, a conversa com o fornecedor cadastrado, a facilidade de pesquisa do aplicativo e como se dão as entregas.
+Neste projeto, expandiremos a possibilidade de universitários da UTFPR de conseguirem vender seus produtos e fazer as entregas de acordo com o que o cliente deseja, tudo isso na universidade. Com uma facilidade de escolha e comunicação com o fornecedor.
+----
+Objetivo do Projeto
+----	
+O principal objetivo deste projeto é desenvolver um sistema de vendas de produtos dentro da UTFPR, que seja capaz de:
+* Otimizar o Processo de Vendas: Facilitar o processo de venda, desde a identificação rápida de produtos em estoque até a finalização da compra, garantindo uma experiência fluida e eficiente para os vendedores e clientes.
+* Controle eficiente de entregas: Pontos de entrega e horários serão sempre uma escolha do fornecedor. Serão selecionados previamente com a preferência do mesmo.
+* Integração com Fornecedores: Criar interfaces que permitam uma comunicação ágil com fornecedores, clientes poderão tirar suas dúvidas a qualquer momento pelo aplicativo.
+* Análise de Dados: Incorporar ferramentas analíticas que forneçam insights sobre tendências de vendas, produtos mais vendidos, períodos de maior demanda, entre outros, auxiliando na tomada de decisões estratégicas.
+* Interface Amigável: Desenvolver uma interface intuitiva e responsiva, que possa ser facilmente utilizada por diferentes perfis de usuários, desde vendedores até gestores.
+* Ao final do projeto, espera-se que o aplicativo esteja funcional, com todas as suas funções prontas e bem otimizado para boas entregas.
+----
+Funcionalidades Principais
+----
+* Cadastro e Gerenciamento de Produtos:
+* Inclusão, edição e exclusão de produtos. Categorização de produtos por tipo, marca, entre outros. Inclusão de fotos e descrições detalhadas. Definição de preços e descontos.
+* Controle de Estoque:
+Registro de estoque diretamente ligada ao fornecedor. Histórico de movimentações. Relatórios de produtos mais vendidos e menos vendidos.
+* Sistema de Vendas:
+Carrinho de compras para facilitar o processo de venda. Registro de vendas com emissão de nota fiscal. Histórico de vendas por cliente ou período. Opções de pagamento (à vista, parcelado, cartão, boleto, etc.).
+* Cadastro e Gerenciamento de Fornecedores:
+Inclusão, edição e exclusão de fornecedores. Registro de pedidos de compra. Histórico de compras por fornecedor.
+* Cadastro e Gerenciamento de Clientes:
+Inclusão, edição e exclusão de clientes. Histórico de compras por cliente. Opção de fidelidade ou programas de recompensa.
+* Relatórios e Análises:
+Relatórios de vendas por período, vendedor ou categoria. Análise de lucratividade. Previsões de demanda baseadas em históricos de venda.
+Interface de Usuário:
+* Dashboards interativos para rápida visualização de indicadores chave. Busca rápida de peças por nome, código ou categoria. Design responsivo para acesso via dispositivos móveis.
+* Integrações:
+Integração com sistemas de pagamento online. Integração com sistemas de contabilidade ou ERP existentes. APIs para integração com outros sistemas ou plataformas.
+----
+Metodologia Ágil para Desenvolvimento do Projeto:
+----
+* Planejamento Inicial:
+Definição clara do escopo do projeto, com base nas funcionalidades básicas sugeridas. Estabelecimento de metas e objetivos a curto, médio e longo prazo.
+* O projeto será dividido em Tasks já propostas pelo criador, podendo serem alteradas durante o processo de desenvolvimento.
+Testes Contínuos:
+* Adoção de práticas de Test-Driven Development (TDD) ou, pelo menos, garantia de que cada funcionalidade implementada seja acompanhada de testes relevantes. Testes manuais e automatizados para garantir a qualidade do software.
+Documentação Iterativa:
+A documentação é atualizada a cada mudança, refletindo as mudanças e adições ao sistema. Isso inclui tanto a documentação técnica quanto a documentação do usuário.
+* Uso de Ferramentas Colaborativas:
+Utilização de ferramentas como o GitHub para controle de versão e colaboração. Plataformas como Trello ou Jira para gerenciamento de tarefas e acompanhamento do progresso.
+* Feedback Contínuo:
+Encorajamento da participação ativa dos usuários (neste caso, outros estudantes, instrutores) para testar e fornecer feedback sobre o sistema em desenvolvimento. Esta metodologia ágil permite uma abordagem flexível e adaptativa, garantindo que os alunos estejam constantemente alinhados com os objetivos do projeto e possam responder rapidamente a mudanças e novos requisitos.
+----
+Cronograma Proposto
+----
+Duração Total: 17 semanas (aproximadamente 4 meses)
+. Task 1 (14/08/2023 - 27/08/2023)
+Planejamento e Design Inicial: Definição da arquitetura do sistema. Escolha das tecnologias e ferramentas. Criação do design básico das interfaces.
+. Task 2 (28/08/2023 - 10/09/2023):
+Desenvolvimento do Módulo de Cadastro: Cadastro de produtos. Cadastro de fornecedores. Cadastro de categorias de produtos.
+. Task 3 (11/09/2023 - 24/09/2023):
+Desenvolvimento da integração de produtos dos fornecedores: Integrar com fornecedores a disponibilidade diária de produtos.
+. Task 4 (25/09/2023 - 08/10/2023):
+Desenvolvimento do Módulo de Vendas: Registro de vendas. Emissão de nota fiscal. Relatórios de vendas.
+. Task 5 (09/10/2023 - 22/10/2023):
+Integração entre Módulos e Testes: Integração entre os módulos de cadastro, estoque e vendas. Testes de integração. Correções de bugs identificados.
+. Task 6 (23/10/2023 - 05/11/2023):
+Desenvolvimento de Funcionalidades Adicionais: Implementação de descontos/promoções nas vendas. Histórico de transações de um produto.
+. Task 7 (06/11/2023 - 19/11/2023):
+Refinamento e Otimização: Melhorias na interface do usuário. Otimização de performance. Implementação de feedbacks recebidos.
+. Task 8 (20/11/2023 - 03/12/2023):
+Testes Finais, Documentação e Preparação para Entrega: Testes finais em todo o sistema. Elaboração da documentação final. Preparação para a apresentação e entrega do projeto. Entrega Final e Validação (04/12/2023 - 07/12/2023):
+Apresentação do projeto. Validação e feedback final.
+----
+Conclusão
+----
+Destacar a relevância prática do projeto, não apenas como uma atividade acadêmica, mas como uma oportunidade de simular desafios reais do mercado de trabalho em desenvolvimento de software.
+
+
+	
